@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-29T17:35:37+08:00",
+  "lastUpdated": "2026-11-29T17:36:40+08:00",
   "tasks": [
     {
       "id": "task-001",
@@ -2020,13 +2020,39 @@
       "tags": [
         "Portal"
       ],
-      "status": "pending",
+      "status": "assigned",
       "progress": 0,
-      "assignees": [],
+      "assignees": [
+        {
+          "name": "Kelvin",
+          "initial": "K",
+          "color": "#2e90fa"
+        }
+      ],
       "dueDate": "2026-11-30",
       "completedAt": null,
       "note": "Set 106 currently active admin/super admin accounts to inactive (60 admin, 46 super admin), oldest created_at first. Do not inactivate Kelvin's keep-active list (52 accounts, including his own). Franchise admin and pt teacher admin were out of scope. Full review list is in Kelvin's chat with Workaholic Cheong.",
       "order": 97
+    },
+    {
+      "id": "task-105",
+      "title": "Upfront and enhance OCOK",
+      "tags": [
+        "App"
+      ],
+      "status": "assigned",
+      "progress": 0,
+      "assignees": [
+        {
+          "name": "Kelvin",
+          "initial": "K",
+          "color": "#2e90fa"
+        }
+      ],
+      "dueDate": "2026-12-04",
+      "completedAt": null,
+      "note": "Move OCOK daily knowledge off the post-order screen and onto the signed-in homepage, showing the auto-modal only once per HKT day. First slice already in flight: https://github.com/preface-ai/app/pull/884 (feat(home): show OCOK daily knowledge once per HKT day), assigned to Kelvin for review when he is back at work. This card is the broader upfront-and-enhance OCOK work; that PR is the first slice.",
+      "order": 98
     }
   ]
 }

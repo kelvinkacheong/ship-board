@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-30T10:33:16+08:00",
+  "lastUpdated": "2026-11-30T11:19:00+08:00",
   "tasks": [
     {
       "id": "task-001",
@@ -1846,17 +1846,22 @@
         "App",
         "Portal"
       ],
-      "status": "in_progress",
-      "progress": 80,
+      "status": "shipped",
+      "progress": 100,
       "assignees": [
         {
           "name": "Maya",
           "initial": "M",
           "color": "#b692f6"
+        },
+        {
+          "name": "Kelvin",
+          "initial": "K",
+          "color": "#2e90fa"
         }
       ],
       "dueDate": null,
-      "completedAt": null,
+      "completedAt": "2026-11-30",
       "note": null,
       "order": 88
     },
@@ -2000,8 +2005,8 @@
       "id": "task-103",
       "title": "CBRE SOP and .md Source of Truth",
       "tags": [],
-      "status": "in_progress",
-      "progress": 80,
+      "status": "shipped",
+      "progress": 100,
       "assignees": [
         {
           "name": "Rachel",
@@ -2010,7 +2015,7 @@
         }
       ],
       "dueDate": "2026-11-27",
-      "completedAt": null,
+      "completedAt": "2026-11-27",
       "note": null,
       "order": 96
     },

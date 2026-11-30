@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-30T11:19:00+08:00",
+  "lastUpdated": "2026-11-30T11:19:58+08:00",
   "tasks": [
     {
       "id": "task-001",
@@ -2025,8 +2025,8 @@
       "tags": [
         "Portal"
       ],
-      "status": "assigned",
-      "progress": 0,
+      "status": "shipped",
+      "progress": 100,
       "assignees": [
         {
           "name": "Kelvin",
@@ -2035,7 +2035,7 @@
         }
       ],
       "dueDate": "2026-11-30",
-      "completedAt": null,
+      "completedAt": "2026-11-30",
       "note": "Set 106 currently active admin/super admin accounts to inactive (60 admin, 46 super admin), oldest created_at first. Do not inactivate Kelvin's keep-active list (52 accounts, including his own). Franchise admin and pt teacher admin were out of scope. Full review list is in Kelvin's chat with Workaholic Cheong.",
       "order": 97
     },

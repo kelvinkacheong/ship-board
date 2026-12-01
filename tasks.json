@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-01T17:34:11+08:00",
+  "lastUpdated": "2026-12-02T00:05:27+08:00",
   "tasks": [
     {
       "id": "task-001",
@@ -2098,6 +2098,26 @@
       "completedAt": null,
       "note": null,
       "order": 100
+    },
+    {
+      "id": "task-108",
+      "title": "Move delete account further away from logout button",
+      "tags": [
+        "App"
+      ],
+      "status": "assigned",
+      "progress": 0,
+      "assignees": [
+        {
+          "name": "Kelvin",
+          "initial": "K",
+          "color": "#2e90fa"
+        }
+      ],
+      "dueDate": null,
+      "completedAt": null,
+      "note": null,
+      "order": 101
     }
   ]
 }

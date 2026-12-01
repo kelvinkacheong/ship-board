@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-30T12:03:03+08:00",
+  "lastUpdated": "2026-12-01T14:44:46+08:00",
   "tasks": [
     {
       "id": "task-001",
@@ -1808,7 +1808,7 @@
         "CBRE"
       ],
       "status": "in_progress",
-      "progress": 50,
+      "progress": 70,
       "assignees": [
         {
           "name": "Rachel",

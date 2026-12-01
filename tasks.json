@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-01T17:33:48+08:00",
+  "lastUpdated": "2026-12-01T17:34:11+08:00",
   "tasks": [
     {
       "id": "task-001",
@@ -2045,8 +2045,8 @@
       "tags": [
         "App"
       ],
-      "status": "assigned",
-      "progress": 0,
+      "status": "shipped",
+      "progress": 100,
       "assignees": [
         {
           "name": "Kelvin",
@@ -2055,7 +2055,7 @@
         }
       ],
       "dueDate": "2026-12-04",
-      "completedAt": null,
+      "completedAt": "2026-12-01",
       "note": "Move OCOK daily knowledge off the post-order screen and onto the signed-in homepage, showing the auto-modal only once per HKT day. First slice already in flight: https://github.com/preface-ai/app/pull/884 (feat(home): show OCOK daily knowledge once per HKT day), assigned to Kelvin for review when he is back at work. This card is the broader upfront-and-enhance OCOK work; that PR is the first slice.",
       "order": 98
     },

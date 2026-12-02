@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-02T15:22:07+08:00",
+  "lastUpdated": "2026-12-02T15:22:27+08:00",
   "tasks": [
     {
       "id": "task-001",
@@ -2138,6 +2138,26 @@
       "completedAt": null,
       "note": null,
       "order": 102
+    },
+    {
+      "id": "task-110",
+      "title": "Add top-up line item option when creating membership order",
+      "tags": [
+        "Portal"
+      ],
+      "status": "assigned",
+      "progress": 0,
+      "assignees": [
+        {
+          "name": "Kelvin",
+          "initial": "K",
+          "color": "#2e90fa"
+        }
+      ],
+      "dueDate": null,
+      "completedAt": null,
+      "note": null,
+      "order": 103
     }
   ]
 }

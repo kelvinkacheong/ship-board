@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-02T15:22:47+08:00",
+  "lastUpdated": "2026-12-02T16:09:58+08:00",
   "tasks": [
     {
       "id": "task-001",
@@ -2178,6 +2178,26 @@
       "completedAt": "2026-12-01",
       "note": null,
       "order": 104
+    },
+    {
+      "id": "task-112",
+      "title": "Unblock b2b and school event showing",
+      "tags": [
+        "App"
+      ],
+      "status": "assigned",
+      "progress": 0,
+      "assignees": [
+        {
+          "name": "Maya",
+          "initial": "M",
+          "color": "#b692f6"
+        }
+      ],
+      "dueDate": null,
+      "completedAt": null,
+      "note": null,
+      "order": 105
     }
   ]
 }

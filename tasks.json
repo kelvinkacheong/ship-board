@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-02T18:01:39+08:00",
+  "lastUpdated": "2026-12-02T18:11:07+08:00",
   "tasks": [
     {
       "id": "task-001",
@@ -2198,6 +2198,26 @@
       "completedAt": "2026-12-02",
       "note": null,
       "order": 105
+    },
+    {
+      "id": "task-113",
+      "title": "Notify nomads when happening fields changed",
+      "tags": [
+        "Portal"
+      ],
+      "status": "assigned",
+      "progress": 0,
+      "assignees": [
+        {
+          "name": "Maya",
+          "initial": "M",
+          "color": "#b692f6"
+        }
+      ],
+      "dueDate": null,
+      "completedAt": null,
+      "note": null,
+      "order": 106
     }
   ]
 }

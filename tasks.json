@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-02T15:22:27+08:00",
+  "lastUpdated": "2026-12-02T15:22:47+08:00",
   "tasks": [
     {
       "id": "task-001",
@@ -2158,6 +2158,26 @@
       "completedAt": null,
       "note": null,
       "order": 103
+    },
+    {
+      "id": "task-111",
+      "title": "Bootcamp page UI enhancement",
+      "tags": [
+        "Portal"
+      ],
+      "status": "shipped",
+      "progress": 100,
+      "assignees": [
+        {
+          "name": "Kelvin",
+          "initial": "K",
+          "color": "#2e90fa"
+        }
+      ],
+      "dueDate": null,
+      "completedAt": "2026-12-01",
+      "note": null,
+      "order": 104
     }
   ]
 }

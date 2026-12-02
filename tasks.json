@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-02T16:09:58+08:00",
+  "lastUpdated": "2026-12-02T16:19:03+08:00",
   "tasks": [
     {
       "id": "task-001",
@@ -2125,8 +2125,8 @@
       "tags": [
         "Portal"
       ],
-      "status": "assigned",
-      "progress": 0,
+      "status": "shipped",
+      "progress": 100,
       "assignees": [
         {
           "name": "Kelvin",
@@ -2135,7 +2135,7 @@
         }
       ],
       "dueDate": null,
-      "completedAt": null,
+      "completedAt": "2026-12-02",
       "note": null,
       "order": 102
     },

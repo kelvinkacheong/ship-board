@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-03T17:13:41+08:00",
+  "lastUpdated": "2026-12-03T17:22:14+08:00",
   "tasks": [
     {
       "id": "task-001",
@@ -2298,6 +2298,26 @@
       "completedAt": null,
       "note": null,
       "order": 110
+    },
+    {
+      "id": "task-118",
+      "title": "Fix segment tracking loophole",
+      "tags": [
+        "App"
+      ],
+      "status": "shipped",
+      "progress": 100,
+      "assignees": [
+        {
+          "name": "Kelvin",
+          "initial": "K",
+          "color": "#2e90fa"
+        }
+      ],
+      "dueDate": null,
+      "completedAt": "2026-12-03",
+      "note": null,
+      "order": 111
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-03T17:07:07+08:00",
+  "lastUpdated": "2026-12-03T17:13:41+08:00",
   "tasks": [
     {
       "id": "task-001",
@@ -2278,6 +2278,26 @@
       "completedAt": null,
       "note": null,
       "order": 109
+    },
+    {
+      "id": "task-117",
+      "title": "Profile page should also allow add kid",
+      "tags": [
+        "App"
+      ],
+      "status": "assigned",
+      "progress": 0,
+      "assignees": [
+        {
+          "name": "Maya",
+          "initial": "M",
+          "color": "#b692f6"
+        }
+      ],
+      "dueDate": null,
+      "completedAt": null,
+      "note": null,
+      "order": 110
     }
   ]
 }

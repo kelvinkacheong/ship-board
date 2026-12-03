@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-02T18:11:07+08:00",
+  "lastUpdated": "2026-12-03T10:39:55+08:00",
   "tasks": [
     {
       "id": "task-001",
@@ -1755,9 +1755,15 @@
       "tags": [
         "Website"
       ],
-      "status": "pending",
-      "progress": 0,
-      "assignees": [],
+      "status": "in_progress",
+      "progress": 50,
+      "assignees": [
+        {
+          "name": "Kelvin",
+          "initial": "K",
+          "color": "#2e90fa"
+        }
+      ],
       "dueDate": null,
       "completedAt": null,
       "note": null,

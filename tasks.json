@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-03T11:10:20+08:00",
+  "lastUpdated": "2026-12-03T11:16:59+08:00",
   "tasks": [
     {
       "id": "task-001",
@@ -2242,6 +2242,42 @@
       "completedAt": null,
       "note": null,
       "order": 107
+    },
+    {
+      "id": "task-115",
+      "title": "Monthly membership notification to membership@preface.ai",
+      "tags": [],
+      "status": "assigned",
+      "progress": 0,
+      "assignees": [
+        {
+          "name": "Maya",
+          "initial": "M",
+          "color": "#b692f6"
+        }
+      ],
+      "dueDate": null,
+      "completedAt": null,
+      "note": null,
+      "order": 108
+    },
+    {
+      "id": "task-116",
+      "title": "Consultation-form mailer to sales team",
+      "tags": [],
+      "status": "assigned",
+      "progress": 0,
+      "assignees": [
+        {
+          "name": "Kelvin",
+          "initial": "K",
+          "color": "#2e90fa"
+        }
+      ],
+      "dueDate": null,
+      "completedAt": null,
+      "note": null,
+      "order": 109
     }
   ]
 }

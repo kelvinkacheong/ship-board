@@ -764,15 +764,6 @@
                 <li>
                   <article class="node backup" data-bedrock-link>
                     <div class="mark backup" aria-hidden="true"></div>
-                    <h2>Preface Bedrock Account 12</h2>
-                    <p>Bedrock only</p>
-                    <p class="state">Backup</p>
-                    <p class="sr-only">Member account under the root. Linked to AWS Bedrock in Preface Operations. Backup.</p>
-                  </article>
-                </li>
-                <li>
-                  <article class="node backup" data-bedrock-link>
-                    <div class="mark backup" aria-hidden="true"></div>
                     <h2>Preface Bedrock Account 15</h2>
                     <p>Bedrock only</p>
                     <p class="state">Backup</p>
@@ -841,6 +832,15 @@
                     <p>B2B client</p>
                     <p class="state">Live</p>
                     <p class="sr-only">Member account under the root. B2B client. Live.</p>
+                  </article>
+                </li>
+                <li>
+                  <article class="node live b2b" data-bedrock-link>
+                    <div class="mark live" aria-hidden="true"></div>
+                    <h2>Preface Bedrock Account 12</h2>
+                    <p>B2B client · EFX 24</p>
+                    <p class="state">Live</p>
+                    <p class="sr-only">Member account under the root. Linked to AWS Bedrock in Preface Operations. B2B client for EFX 24. Live.</p>
                   </article>
                 </li>
               </ul>
@@ -921,21 +921,94 @@
         return false;
       }
 
-      function linkedSpan(fb) {
-        var top = Infinity;
-        var bottom = 0;
-        var left = Infinity;
-        accounts.forEach(function (el) {
+      // Separate rails where a non-Bedrock account sits between Bedrock
+      // accounts, so the dashed link does not line up with that account.
+      function bedrockBands(fb) {
+        var items = accounts.map(function (el) {
           var b = box(el);
-          if (b.top < top) top = b.top;
-          if (b.bottom > bottom) bottom = b.bottom;
-          if (b.left < left) left = b.left;
+          return { top: b.top, bottom: b.bottom, left: b.left };
+        }).sort(function (a, b) {
+          return a.top - b.top || a.left - b.left;
         });
-        return {
-          y1: top - fb.top,
-          y2: bottom - fb.top,
-          cardLeft: left - fb.left
-        };
+        var others = Array.prototype.slice.call(
+          document.querySelectorAll(".pills .node:not([data-bedrock-link])")
+        ).map(function (el) { return box(el); });
+
+        function hasAccountBetween(aboveBottom, belowTop) {
+          return others.some(function (r) {
+            var mid = r.top + r.height / 2;
+            return mid > aboveBottom + 1 && mid < belowTop - 1;
+          });
+        }
+
+        var bands = [];
+        items.forEach(function (item) {
+          var band = bands[bands.length - 1];
+          if (!band || hasAccountBetween(band.bottom, item.top)) {
+            bands.push({ top: item.top, bottom: item.bottom, left: item.left });
+            return;
+          }
+          if (item.bottom > band.bottom) band.bottom = item.bottom;
+          if (item.left < band.left) band.left = item.left;
+        });
+
+        return bands.map(function (band) {
+          return {
+            y1: band.top - fb.top,
+            y2: band.bottom - fb.top,
+            cardLeft: band.left - fb.left
+          };
+        });
+      }
+
+      function sideGutter(cardLeft, tx) {
+        var gap = cardLeft - tx;
+        var gutter = tx + (gap > 0 ? gap * 0.45 : 12);
+        if (gutter > cardLeft - 6) gutter = cardLeft - 6;
+        if (gutter < tx + 6) gutter = tx + 6;
+        return gutter;
+      }
+
+      function lineHitsCard(y, x1, x2, fb) {
+        var left = Math.min(x1, x2);
+        var right = Math.max(x1, x2);
+        var nodes = document.querySelectorAll(".pills .node");
+        for (var i = 0; i < nodes.length; i++) {
+          var b = box(nodes[i]);
+          var top = b.top - fb.top;
+          var bottom = b.bottom - fb.top;
+          var cardLeft = b.left - fb.left;
+          var cardRight = b.right - fb.left;
+          if (y <= top + 1 || y >= bottom - 1) continue;
+          if (cardRight > left + 1 && cardLeft < right - 1) return true;
+        }
+        return false;
+      }
+
+      function openGapAbove(y1, fb) {
+        var limit = 0;
+        var nodes = document.querySelectorAll(".pills .node");
+        for (var i = 0; i < nodes.length; i++) {
+          var bottom = box(nodes[i]).bottom - fb.top;
+          if (bottom <= y1 + 1 && bottom > limit) limit = bottom;
+        }
+        if (limit === 0 || limit >= y1) return y1;
+        return (limit + y1) / 2;
+      }
+
+      function arrowBand(bands, ty) {
+        var best = bands[0];
+        var bestDist = Infinity;
+        bands.forEach(function (band) {
+          var dist = 0;
+          if (ty < band.y1) dist = band.y1 - ty;
+          else if (ty > band.y2) dist = ty - band.y2;
+          if (dist < bestDist) {
+            bestDist = dist;
+            best = band;
+          }
+        });
+        return best;
       }
 
       function draw() {
@@ -949,18 +1022,26 @@
         var bb = box(bedrock);
         var tx = bb.right - fb.left;
         var ty = bb.top + bb.height / 2 - fb.top;
-        var link = linkedSpan(fb);
+        var bands = bedrockBands(fb);
+        if (bands.length === 0) return;
+        var target = arrowBand(bands, ty);
         var join = ty;
-        if (join < link.y1) join = link.y1;
-        if (join > link.y2) join = link.y2;
+        if (join < target.y1) join = target.y1;
+        if (join > target.y2) join = target.y2;
 
         if (!stacked) {
-          var gap = link.cardLeft - tx;
-          var gutter = tx + (gap > 0 ? gap * 0.45 : 12);
-          if (gutter > link.cardLeft - 6) gutter = link.cardLeft - 6;
-          if (gutter < tx + 6) gutter = tx + 6;
-          addPath("M " + gutter + " " + link.y1 + " V " + link.y2, false, "#b42318", true);
-          addPath("M " + gutter + " " + join + " H " + tx, true, "#b42318", true);
+          bands.forEach(function (link) {
+            var gutter = sideGutter(link.cardLeft, tx);
+            addPath("M " + gutter + " " + link.y1 + " V " + link.y2, false, "#b42318", true);
+            if (link === target) {
+              addPath("M " + gutter + " " + join + " H " + tx, true, "#b42318", true);
+              return;
+            }
+            var mid = (link.y1 + link.y2) / 2;
+            var lane = tx + 12;
+            if (lane > gutter - 10) lane = (tx + gutter) / 2;
+            addPath("M " + gutter + " " + mid + " H " + lane + " V " + join, false, "#b42318", true);
+          });
           return;
         }
 
@@ -975,7 +1056,35 @@
         var sideTop = box(document.querySelector("li.side")).top - fb.top;
         var gapY = sideTop - 14;
         if (gapY < gapTop) gapY = gapTop;
-        addPath("M " + gutter + " " + link.y2 + " V " + gapY + " H " + bx + " V " + by, true, "#b42318", true);
+        addPath("M " + gutter + " " + target.y2 + " V " + gapY + " H " + bx + " V " + by, true, "#b42318", true);
+
+        bands.forEach(function (link) {
+          if (link === target) return;
+          var mid = (link.y1 + link.y2) / 2;
+          var lane = gutter - 14;
+          if (lane < 4) lane = 4;
+          var throughCard = lineHitsCard(mid, link.cardLeft, lane, fb);
+          if (!throughCard) {
+            addPath(
+              "M " + link.cardLeft + " " + mid + " H " + lane + " V " + target.y2 + " H " + gutter,
+              false,
+              "#b42318",
+              true
+            );
+            return;
+          }
+          var exitY = openGapAbove(link.y1, fb);
+          addPath(
+            "M " + (link.cardLeft + 10) + " " + link.y1 +
+            " V " + exitY +
+            " H " + lane +
+            " V " + target.y2 +
+            " H " + gutter,
+            false,
+            "#b42318",
+            true
+          );
+        });
       }
 
       var pending = false;

@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-03T16:30:53+08:00",
+  "lastUpdated": "2026-12-03T17:07:07+08:00",
   "tasks": [
     {
       "id": "task-001",
@@ -2229,8 +2229,8 @@
       "id": "task-114",
       "title": "Members only 1 page further to block",
       "tags": [],
-      "status": "assigned",
-      "progress": 0,
+      "status": "shipped",
+      "progress": 100,
       "assignees": [
         {
           "name": "Maya",
@@ -2239,7 +2239,7 @@
         }
       ],
       "dueDate": null,
-      "completedAt": null,
+      "completedAt": "2026-12-03",
       "note": null,
       "order": 107
     },

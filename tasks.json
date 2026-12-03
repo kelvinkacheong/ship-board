@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-03T11:16:59+08:00",
+  "lastUpdated": "2026-12-03T16:30:53+08:00",
   "tasks": [
     {
       "id": "task-001",
@@ -1755,8 +1755,8 @@
       "tags": [
         "Website"
       ],
-      "status": "in_progress",
-      "progress": 50,
+      "status": "shipped",
+      "progress": 100,
       "assignees": [
         {
           "name": "Kelvin",
@@ -1765,7 +1765,7 @@
         }
       ],
       "dueDate": null,
-      "completedAt": null,
+      "completedAt": "2026-12-03",
       "note": null,
       "order": 83
     },

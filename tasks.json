@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-07T18:20:52+08:00",
+  "lastUpdated": "2026-12-07T19:16:24+08:00",
   "tasks": [
     {
       "id": "task-001",
@@ -2378,6 +2378,26 @@
       "completedAt": null,
       "note": null,
       "order": 114
+    },
+    {
+      "id": "task-122",
+      "title": "Bug fix on race condition when ordering",
+      "tags": [
+        "App"
+      ],
+      "status": "assigned",
+      "progress": 0,
+      "assignees": [
+        {
+          "name": "Kelvin",
+          "initial": "K",
+          "color": "#2e90fa"
+        }
+      ],
+      "dueDate": null,
+      "completedAt": null,
+      "note": null,
+      "order": 115
     }
   ]
 }

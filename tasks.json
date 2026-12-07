@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-07T10:18:29+08:00",
+  "lastUpdated": "2026-12-07T18:20:52+08:00",
   "tasks": [
     {
       "id": "task-001",
@@ -2338,6 +2338,46 @@
       "completedAt": "2026-12-04",
       "note": null,
       "order": 112
+    },
+    {
+      "id": "task-120",
+      "title": "Plan year-end ruby and rails upgrade",
+      "tags": [
+        "Backend"
+      ],
+      "status": "assigned",
+      "progress": 0,
+      "assignees": [
+        {
+          "name": "Kelvin",
+          "initial": "K",
+          "color": "#2e90fa"
+        }
+      ],
+      "dueDate": null,
+      "completedAt": null,
+      "note": null,
+      "order": 113
+    },
+    {
+      "id": "task-121",
+      "title": "Plan year-end SDK upgrade",
+      "tags": [
+        "App"
+      ],
+      "status": "assigned",
+      "progress": 0,
+      "assignees": [
+        {
+          "name": "Kelvin",
+          "initial": "K",
+          "color": "#2e90fa"
+        }
+      ],
+      "dueDate": null,
+      "completedAt": null,
+      "note": null,
+      "order": 114
     }
   ]
 }

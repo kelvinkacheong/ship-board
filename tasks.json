@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-08T16:54:34+08:00",
+  "lastUpdated": "2026-12-08T16:55:29+08:00",
   "tasks": [
     {
       "id": "task-001",
@@ -2416,7 +2416,7 @@
       ],
       "dueDate": null,
       "completedAt": null,
-      "note": "Add real idempotency-key handling so duplicate checkouts with the same key return the existing order instead of creating another. App already sends idempotency_key; App race fix shipped via preface-ai/app #892 / EAS Update. Not urgent \u2014 handle later. Related open PR https://github.com/preface-ai/preface-nomad-b/pull/5792 (10s cart fingerprint + advisory lock) is superseded by the key path unless Kelvin says otherwise; park/close that PR rather than polish fingerprint.",
+      "note": "Add real idempotency-key handling so duplicate checkouts with the same key return the existing order instead of creating another. App already sends idempotency_key; App race fix shipped via preface-ai/app #892 / EAS Update. Not urgent \u2014 handle later. Fingerprint PR https://github.com/preface-ai/preface-nomad-b/pull/5792 was closed unmerged (Kelvin confirmed fingerprint not relevant; superseded by the key path).",
       "order": 116
     }
   ]

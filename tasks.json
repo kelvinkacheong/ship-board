@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-07T19:16:24+08:00",
+  "lastUpdated": "2026-12-08T16:54:34+08:00",
   "tasks": [
     {
       "id": "task-001",
@@ -2385,6 +2385,26 @@
       "tags": [
         "App"
       ],
+      "status": "shipped",
+      "progress": 100,
+      "assignees": [
+        {
+          "name": "Kelvin",
+          "initial": "K",
+          "color": "#2e90fa"
+        }
+      ],
+      "dueDate": null,
+      "completedAt": "2026-12-08",
+      "note": null,
+      "order": 115
+    },
+    {
+      "id": "task-123",
+      "title": "Add checkout idempotency-key handling in preface-nomad-b",
+      "tags": [
+        "Backend"
+      ],
       "status": "assigned",
       "progress": 0,
       "assignees": [
@@ -2396,8 +2416,8 @@
       ],
       "dueDate": null,
       "completedAt": null,
-      "note": null,
-      "order": 115
+      "note": "Add real idempotency-key handling so duplicate checkouts with the same key return the existing order instead of creating another. App already sends idempotency_key; App race fix shipped via preface-ai/app #892 / EAS Update. Not urgent \u2014 handle later. Related open PR https://github.com/preface-ai/preface-nomad-b/pull/5792 (10s cart fingerprint + advisory lock) is superseded by the key path unless Kelvin says otherwise; park/close that PR rather than polish fingerprint.",
+      "order": 116
     }
   ]
 }

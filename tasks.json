@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-09T09:50:44+08:00",
+  "lastUpdated": "2026-12-09T10:20:44+08:00",
   "tasks": [
     {
       "id": "task-001",
@@ -2425,11 +2425,17 @@
       "tags": [
         "Backend"
       ],
-      "status": "pending",
-      "progress": 0,
-      "assignees": [],
+      "status": "shipped",
+      "progress": 100,
+      "assignees": [
+        {
+          "name": "Kelvin",
+          "initial": "K",
+          "color": "#2e90fa"
+        }
+      ],
       "dueDate": null,
-      "completedAt": null,
+      "completedAt": "2026-12-09",
       "note": null,
       "order": 117
     }

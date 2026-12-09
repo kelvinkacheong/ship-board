@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-08T16:55:29+08:00",
+  "lastUpdated": "2026-12-09T09:50:00+08:00",
   "tasks": [
     {
       "id": "task-001",
@@ -2265,17 +2265,17 @@
       "id": "task-116",
       "title": "Consultation-form mailer to sales team",
       "tags": [],
-      "status": "assigned",
-      "progress": 0,
+      "status": "shipped",
+      "progress": 100,
       "assignees": [
         {
-          "name": "Kelvin",
-          "initial": "K",
-          "color": "#2e90fa"
+          "name": "Rachel",
+          "initial": "R",
+          "color": "#12b76a"
         }
       ],
       "dueDate": null,
-      "completedAt": null,
+      "completedAt": "2026-12-09",
       "note": null,
       "order": 109
     },

@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-10T14:20:46+08:00",
+  "lastUpdated": "2026-12-10T15:26:14+08:00",
   "tasks": [
     {
       "id": "task-001",
@@ -2438,6 +2438,31 @@
       "completedAt": "2026-12-09",
       "note": null,
       "order": 117
+    },
+    {
+      "id": "task-125",
+      "title": "Share credits with friends",
+      "tags": [
+        "App"
+      ],
+      "status": "assigned",
+      "progress": 0,
+      "assignees": [
+        {
+          "name": "Maya",
+          "initial": "M",
+          "color": "#b692f6"
+        },
+        {
+          "name": "Kelvin",
+          "initial": "K",
+          "color": "#2e90fa"
+        }
+      ],
+      "dueDate": null,
+      "completedAt": null,
+      "note": null,
+      "order": 118
     }
   ]
 }

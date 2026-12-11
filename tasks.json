@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-11T12:07:55+08:00",
+  "lastUpdated": "2026-12-11T12:08:20+08:00",
   "tasks": [
     {
       "id": "task-001",
@@ -149,7 +149,7 @@
       "tags": [
         "Website"
       ],
-      "status": "pending_further_actions",
+      "status": "shipped",
       "progress": 100,
       "assignees": [
         {
@@ -159,7 +159,7 @@
         }
       ],
       "dueDate": "2026-10-16",
-      "completedAt": null,
+      "completedAt": "2026-12-11",
       "note": null,
       "order": 2
     },
@@ -2151,7 +2151,7 @@
       "tags": [
         "Portal"
       ],
-      "status": "pending_further_actions",
+      "status": "shipped",
       "progress": 100,
       "assignees": [
         {
@@ -2161,7 +2161,7 @@
         }
       ],
       "dueDate": null,
-      "completedAt": null,
+      "completedAt": "2026-12-10",
       "note": null,
       "order": 103
     },

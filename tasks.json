@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-10T15:26:14+08:00",
+  "lastUpdated": "2026-12-11T12:07:55+08:00",
   "tasks": [
     {
       "id": "task-001",
@@ -2211,8 +2211,8 @@
       "tags": [
         "Portal"
       ],
-      "status": "in_progress",
-      "progress": 80,
+      "status": "shipped",
+      "progress": 100,
       "assignees": [
         {
           "name": "Rachel",
@@ -2221,7 +2221,7 @@
         }
       ],
       "dueDate": null,
-      "completedAt": null,
+      "completedAt": "2026-12-10",
       "note": null,
       "order": 106
     },

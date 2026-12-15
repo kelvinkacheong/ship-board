@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-15T10:07:49+08:00",
+  "lastUpdated": "2026-12-15T16:14:14+08:00",
   "tasks": [
     {
       "id": "task-001",
@@ -2483,6 +2483,31 @@
       "completedAt": null,
       "note": null,
       "order": 119
+    },
+    {
+      "id": "task-127",
+      "title": "Launch ISP website",
+      "tags": [
+        "Website"
+      ],
+      "status": "shipped",
+      "progress": 100,
+      "assignees": [
+        {
+          "name": "Kelvin",
+          "initial": "K",
+          "color": "#2e90fa"
+        },
+        {
+          "name": "Maya",
+          "initial": "M",
+          "color": "#b692f6"
+        }
+      ],
+      "dueDate": null,
+      "completedAt": "2026-12-15",
+      "note": null,
+      "order": 120
     }
   ]
 }

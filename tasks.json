@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-16T09:55:14+08:00",
+  "lastUpdated": "2026-12-16T09:55:42+08:00",
   "tasks": [
     {
       "id": "task-001",
@@ -2508,6 +2508,27 @@
       "completedAt": "2026-12-15",
       "note": null,
       "order": 120
+    },
+    {
+      "id": "task-128",
+      "title": "Bootcamp sessions should be able to be rescheduled on the app",
+      "tags": [
+        "App",
+        "Backend"
+      ],
+      "status": "in_progress",
+      "progress": 50,
+      "assignees": [
+        {
+          "name": "Maya",
+          "initial": "M",
+          "color": "#b692f6"
+        }
+      ],
+      "dueDate": null,
+      "completedAt": null,
+      "note": null,
+      "order": 121
     }
   ]
 }

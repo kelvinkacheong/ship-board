@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-18T17:49:03+08:00",
+  "lastUpdated": "2026-12-18T18:01:30+08:00",
   "tasks": [
     {
       "id": "task-001",
@@ -2445,8 +2445,8 @@
       "tags": [
         "App"
       ],
-      "status": "in_progress",
-      "progress": 80,
+      "status": "pending_further_actions",
+      "progress": 100,
       "assignees": [
         {
           "name": "Maya",
@@ -2465,8 +2465,8 @@
       "tags": [
         "Portal"
       ],
-      "status": "in_progress",
-      "progress": 66,
+      "status": "shipped",
+      "progress": 100,
       "assignees": [
         {
           "name": "Kelvin",
@@ -2475,7 +2475,7 @@
         }
       ],
       "dueDate": null,
-      "completedAt": null,
+      "completedAt": "2026-12-18",
       "note": null,
       "order": 119
     },
@@ -2511,8 +2511,8 @@
         "App",
         "Backend"
       ],
-      "status": "in_progress",
-      "progress": 50,
+      "status": "pending_further_actions",
+      "progress": 100,
       "assignees": [
         {
           "name": "Maya",

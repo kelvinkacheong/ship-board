@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-16T12:35:05+08:00",
+  "lastUpdated": "2026-12-18T09:51:38+08:00",
   "tasks": [
     {
       "id": "task-001",
@@ -2452,11 +2452,6 @@
           "name": "Maya",
           "initial": "M",
           "color": "#b692f6"
-        },
-        {
-          "name": "Kelvin",
-          "initial": "K",
-          "color": "#2e90fa"
         }
       ],
       "dueDate": null,

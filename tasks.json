@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-22T12:02:42+08:00",
+  "lastUpdated": "2026-12-22T12:40:28+08:00",
   "tasks": [
     {
       "id": "task-001",
@@ -2511,8 +2511,8 @@
       "tags": [
         "App"
       ],
-      "status": "in_progress",
-      "progress": 20,
+      "status": "shipped",
+      "progress": 100,
       "assignees": [
         {
           "name": "Kelvin",
@@ -2521,7 +2521,7 @@
         }
       ],
       "dueDate": null,
-      "completedAt": null,
+      "completedAt": "2026-12-22",
       "note": null,
       "order": 122
     },
@@ -2565,6 +2565,26 @@
       "completedAt": null,
       "note": null,
       "order": 124
+    },
+    {
+      "id": "task-132",
+      "title": "Redemption success screen enhancement",
+      "tags": [
+        "App"
+      ],
+      "status": "assigned",
+      "progress": 0,
+      "assignees": [
+        {
+          "name": "Kelvin",
+          "initial": "K",
+          "color": "#2e90fa"
+        }
+      ],
+      "dueDate": "2026-12-24",
+      "completedAt": null,
+      "note": null,
+      "order": 125
     }
   ]
 }

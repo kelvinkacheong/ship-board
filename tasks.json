@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-22T14:44:12+08:00",
+  "lastUpdated": "2026-12-22T15:16:45+08:00",
   "tasks": [
     {
       "id": "task-001",
@@ -2605,6 +2605,26 @@
       "completedAt": "2026-12-22",
       "note": null,
       "order": 126
+    },
+    {
+      "id": "task-134",
+      "title": "Create adult / kid accounts need gender field",
+      "tags": [
+        "App"
+      ],
+      "status": "assigned",
+      "progress": 0,
+      "assignees": [
+        {
+          "name": "Maya",
+          "initial": "M",
+          "color": "#b692f6"
+        }
+      ],
+      "dueDate": null,
+      "completedAt": null,
+      "note": null,
+      "order": 127
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-22T12:40:28+08:00",
+  "lastUpdated": "2026-12-22T12:40:58+08:00",
   "tasks": [
     {
       "id": "task-001",
@@ -2585,6 +2585,26 @@
       "completedAt": null,
       "note": null,
       "order": 125
+    },
+    {
+      "id": "task-133",
+      "title": "Retire most of the Customer Portal pages",
+      "tags": [
+        "Backend"
+      ],
+      "status": "assigned",
+      "progress": 0,
+      "assignees": [
+        {
+          "name": "Kelvin",
+          "initial": "K",
+          "color": "#2e90fa"
+        }
+      ],
+      "dueDate": "2026-12-24",
+      "completedAt": null,
+      "note": null,
+      "order": 126
     }
   ]
 }

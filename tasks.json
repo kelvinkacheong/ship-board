@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-23T16:24:13+08:00",
+  "lastUpdated": "2026-12-23T16:24:39+08:00",
   "tasks": [
     {
       "id": "task-001",
@@ -2612,8 +2612,8 @@
       "tags": [
         "App"
       ],
-      "status": "assigned",
-      "progress": 0,
+      "status": "shipped",
+      "progress": 100,
       "assignees": [
         {
           "name": "Maya",
@@ -2621,8 +2621,8 @@
           "color": "#b692f6"
         }
       ],
-      "dueDate": null,
-      "completedAt": null,
+      "dueDate": "2026-12-23",
+      "completedAt": "2026-12-23",
       "note": null,
       "order": 127
     },

@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-22T15:20:01+08:00",
+  "lastUpdated": "2026-12-23T12:14:54+08:00",
   "tasks": [
     {
       "id": "task-001",
@@ -2639,6 +2639,26 @@
       "completedAt": null,
       "note": null,
       "order": 128
+    },
+    {
+      "id": "task-136",
+      "title": "Make Preface logo smaller and add active membership filter",
+      "tags": [
+        "Portal"
+      ],
+      "status": "assigned",
+      "progress": 0,
+      "assignees": [
+        {
+          "name": "Kelvin",
+          "initial": "K",
+          "color": "#2e90fa"
+        }
+      ],
+      "dueDate": "2026-12-24",
+      "completedAt": null,
+      "note": null,
+      "order": 129
     }
   ]
 }

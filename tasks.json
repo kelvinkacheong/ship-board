@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-23T16:37:18+08:00",
+  "lastUpdated": "2026-12-23T17:56:22+08:00",
   "tasks": [
     {
       "id": "task-001",
@@ -1418,17 +1418,12 @@
       "progress": 0,
       "assignees": [
         {
-          "name": "Maya",
-          "initial": "M",
-          "color": "#b692f6"
-        },
-        {
           "name": "Kelvin",
           "initial": "K",
           "color": "#2e90fa"
         }
       ],
-      "dueDate": null,
+      "dueDate": "2026-12-31",
       "completedAt": null,
       "note": null,
       "order": 67

@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-23T16:24:39+08:00",
+  "lastUpdated": "2026-12-23T16:37:18+08:00",
   "tasks": [
     {
       "id": "task-001",
@@ -2659,6 +2659,22 @@
       "completedAt": "2026-12-23",
       "note": null,
       "order": 129
+    },
+    {
+      "id": "task-137",
+      "title": "Allow scheduled customer notification",
+      "tags": [
+        "App",
+        "Backend",
+        "Portal"
+      ],
+      "status": "pending",
+      "progress": 0,
+      "assignees": [],
+      "dueDate": null,
+      "completedAt": null,
+      "note": null,
+      "order": 130
     }
   ]
 }

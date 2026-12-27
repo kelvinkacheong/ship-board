@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-24T19:28:51+08:00",
+  "lastUpdated": "2026-12-27T17:10:57+08:00",
   "tasks": [
     {
       "id": "task-001",
@@ -2670,6 +2670,27 @@
       "completedAt": null,
       "note": null,
       "order": 130
+    },
+    {
+      "id": "task-138",
+      "title": "Change customer notification to scheduled job so it won't trigger timeout error",
+      "tags": [
+        "Portal",
+        "Backend"
+      ],
+      "status": "assigned",
+      "progress": 0,
+      "assignees": [
+        {
+          "name": "Maya",
+          "initial": "M",
+          "color": "#b692f6"
+        }
+      ],
+      "dueDate": "2027-01-01",
+      "completedAt": null,
+      "note": null,
+      "order": 131
     }
   ]
 }

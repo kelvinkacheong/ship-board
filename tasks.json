@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-27T17:10:57+08:00",
+  "lastUpdated": "2026-12-27T17:13:24+08:00",
   "tasks": [
     {
       "id": "task-001",
@@ -1590,7 +1590,7 @@
     },
     {
       "id": "task-083",
-      "title": "(backend) Replace the Preface app\u2019s long-lived JWT with short-lived access + refresh tokens.",
+      "title": "(backend) (app) Replace the Preface app\u2019s long-lived JWT with short-lived access + refresh tokens.",
       "tags": [
         "App"
       ],
@@ -2691,6 +2691,27 @@
       "completedAt": null,
       "note": null,
       "order": 131
+    },
+    {
+      "id": "task-139",
+      "title": "Admin portal 1 month timeout",
+      "tags": [
+        "Backend",
+        "Portal"
+      ],
+      "status": "assigned",
+      "progress": 0,
+      "assignees": [
+        {
+          "name": "Kelvin",
+          "initial": "K",
+          "color": "#2e90fa"
+        }
+      ],
+      "dueDate": null,
+      "completedAt": null,
+      "note": null,
+      "order": 132
     }
   ]
 }

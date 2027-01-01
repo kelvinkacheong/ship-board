@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-30T10:24:15+08:00",
+  "lastUpdated": "2027-01-01T12:33:04+08:00",
   "tasks": [
     {
       "id": "task-001",
@@ -2732,6 +2732,53 @@
       "completedAt": null,
       "note": null,
       "order": 133
+    },
+    {
+      "id": "task-141",
+      "title": "Rescheduling feature follow-up: kids side have extra logic - a session can only be moved once per user",
+      "tags": [
+        "App",
+        "Backend"
+      ],
+      "status": "pending",
+      "progress": 0,
+      "assignees": [],
+      "dueDate": null,
+      "completedAt": null,
+      "note": null,
+      "order": 134
+    },
+    {
+      "id": "task-142",
+      "title": "Extend type of course overview to support multimedia. On app should be able to enlarge",
+      "tags": [
+        "Backend",
+        "Portal",
+        "App"
+      ],
+      "status": "pending",
+      "progress": 0,
+      "assignees": [],
+      "dueDate": null,
+      "completedAt": null,
+      "note": null,
+      "order": 135
+    },
+    {
+      "id": "task-143",
+      "title": "For last session of a bootcamp, should show one extra field for course recap other than notes",
+      "tags": [
+        "Backend",
+        "Portal",
+        "App"
+      ],
+      "status": "pending",
+      "progress": 0,
+      "assignees": [],
+      "dueDate": null,
+      "completedAt": null,
+      "note": null,
+      "order": 136
     }
   ]
 }
